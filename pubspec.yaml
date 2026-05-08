@@ -1,0 +1,137 @@
+# pubspec.yaml
+name: hudhud
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  cupertino_icons: ^1.0.8
+  xmpp_stone: ^0.4.2
+  emailjs: ^4.0.0
+  http: ^1.1.0
+  mobile_scanner: ^7.2.0
+  intl_phone_field: ^3.2.0
+  # pin_code_fields: ^9.1.0
+  image_picker: ^1.0.7
+  file_picker: ^10.3.1
+  path_provider: ^2.1.2
+  emoji_picker_flutter: ^4.3.0
+  audioplayers: ^6.6.0
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^10.0.0 
+  record: ^6.0.0
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.0
+  font_awesome_flutter: 10.12.0
+  skeletonizer: ^2.1.0+1
+  provider: ^6.1.5+1
+  mailer: ^7.1.0
+  dio: ^5.4.0  # ✅ للرفع القوي
+  path: ^1.8.3 # ✅ للتعامل مع المسارات
+  mime: ^2.0.0 # ✅ لمعرفة نوع الملف (image/audio)
+  open_file: ^3.3.2 # لفتح الملفات عند الضغط عليها
+  cached_network_image: ^3.3.1 # لعرض الصور بذكاء
+  equatable: ^2.0.7
+  flutter_image_compress: ^2.3.0 # لضغط الصور
+  flutter_webrtc: ^1.3.1  # تأكد من استخدام آخر إصدار متوافق
+  permission_handler: ^12.0.1
+  pin_code_fields: 8.0.1
+  get_storage: ^2.1.1
+  get: ^4.7.2
+  cryptography: ^2.7.0
+
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: "^0.14.4"
+  get_storage: ^2.1.1
+  get: ^4.7.2
+  flutter_test:
+    sdk: flutter
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
+flutter_assets:
+  assets_path: assets/images
+  output_path: lib/core/utils
+  filename: app_images.dart
+  field_prefix: null
+
+
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21 
+  web:
+    generate: true
+    image_path: "assets/images/logo.png"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/images/logo.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/images/logo.png"

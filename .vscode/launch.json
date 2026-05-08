@@ -1,0 +1,33 @@
+{
+    "configurations": [
+        
+        {
+            "name": "myPhone via network",
+            "program": "lib/main.dart",
+            "deviceId": "192.168.1.112:5555",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "myPhone via cable",
+            "program": "lib/main.dart",
+            "deviceId": "RF8MA0QA3WP",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "Mom's Phone via cable",
+            "program": "lib/main.dart",
+            "deviceId": "54414e4132583398",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "Mom's Phone via Network",
+            "program": "lib/main.dart",
+            "deviceId": "192.168.1.102:5555",
+            "request": "launch",
+            "type": "dart"
+        }
+    ]
+}
